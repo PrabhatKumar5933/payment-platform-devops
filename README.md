@@ -50,7 +50,7 @@ kubectl create namespace payment-system
 
 Create a local development secret. Use the same token for both services.
 
-kubectl create secret generic payment-secrets --namespace payment-system --from-literal=SERVICE_TOKEN='local-dev-payment-token-2026'
+kubectl create secret generic payment-secrets --namespace payment-system --from-literal=SERVICE_TOKEN='REPLACE_WITH_LOCAL_DEV_TOKEN'
 
 Do not commit real credentials or production secrets to Git.
 
@@ -203,3 +203,4 @@ payment-platform/
 |-- monitoring/
 |-- README.md
 |-- .gitignore
+
