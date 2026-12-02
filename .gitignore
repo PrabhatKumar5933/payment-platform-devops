@@ -1,0 +1,12 @@
+﻿.env
+.env.*
+!.env.example
+*.pem
+*.key
+kubeconfig
+*.log
+__pycache__/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
